@@ -12,7 +12,7 @@
 
 I'm an **AI Engineer** with a strong **data engineering** foundation. I build the pipelines, data quality layers, and serving infrastructure that make AI systems reliable in production, especially in fintech.
 
-- MS Computer Science, Auburn University at Montgomery (Dec 2026)
+- MS Computer Science, Auburn University at Montgomery (Dec 2025)
 - US work authorization, no sponsorship required, available immediately
 - Target roles: **AI Engineer | ML Engineer | LLM Application Engineer | Data/AI Platform Engineer**
 
