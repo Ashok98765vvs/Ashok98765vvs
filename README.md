@@ -1,4 +1,4 @@
-# Hi, I'm Ashok Shankarappa — AI Engineer (Data & LLM Systems)
+# Hi, I'm Ashok Shankar — AI Engineer (Data & LLM Systems)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ashok--s1-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/ashok-s1)
 [![GitHub](https://img.shields.io/badge/GitHub-Ashok98765vvs-181717?style=flat&logo=github)](https://github.com/Ashok98765vvs)
